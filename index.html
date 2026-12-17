@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robin M. Almarez | IT Educator &amp; PHP/MySQL Developer</title>
+  <meta name="description" content="Robin M. Almarez — Lecturer II at City College of Calapan, IT educator, PHP/MySQL developer, and TESDA CSS NC II trainer based in Calapan City, Oriental Mindoro, Philippines." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+
+  <!-- ============ NAV ============ -->
+  <header id="top-nav" class="fixed inset-x-0 top-0 z-50 transition bg-white/0">
+    <nav class="container-x flex items-center justify-between h-16">
+      <a href="#home" class="font-display font-extrabold text-navy-900 text-lg tracking-tight">
+        Robin<span class="text-sky-500">.</span>Almarez
+      </a>
+      <ul class="hidden lg:flex items-center gap-7">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#credentials" class="nav-link">Credentials</a></li>
+        <li><a href="#teaching" class="nav-link">Teaching</a></li>
+        <li><a href="#research" class="nav-link">Research</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="px-4 py-2 rounded-lg bg-navy-900 text-white text-sm font-semibold hover:bg-navy-700 transition">Contact</a></li>
+      </ul>
+      <button id="menu-btn" class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-sky-100" aria-label="Open menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-lg">
+      <ul class="container-x py-4 grid gap-1">
+        <li><a href="#about" class="block py-2 nav-link">About</a></li>
+        <li><a href="#experience" class="block py-2 nav-link">Experience</a></li>
+        <li><a href="#skills" class="block py-2 nav-link">Skills</a></li>
+        <li><a href="#projects" class="block py-2 nav-link">Projects</a></li>
+        <li><a href="#credentials" class="block py-2 nav-link">Credentials</a></li>
+        <li><a href="#teaching" class="block py-2 nav-link">Teaching</a></li>
+        <li><a href="#research" class="block py-2 nav-link">Research</a></li>
+        <li><a href="#services" class="block py-2 nav-link">Services</a></li>
+        <li><a href="#contact" class="block py-2 nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-sky-50 to-white pt-32 pb-20 md:pt-40 md:pb-28">
+      <div class="absolute -top-24 -right-24 w-[28rem] h-[28rem] rounded-full bg-sky-200/50 blur-3xl"></div>
+      <div class="absolute top-40 -left-32 w-80 h-80 rounded-full bg-sky-100 blur-3xl"></div>
+      <div class="container-x relative grid md:grid-cols-[1.4fr_1fr] gap-12 items-center">
+        <div>
+          <p class="eyebrow">Teaching. Developing. Innovating.</p>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-navy-900 leading-[1.1] mt-3">
+            Robin M. Almarez
+          </h1>
+          <p class="mt-4 text-lg font-semibold text-navy-700">
+            Lecturer II &nbsp;·&nbsp; IT Educator &nbsp;·&nbsp; PHP/MySQL Developer &nbsp;·&nbsp; TESDA CSS NC II Trainer
+          </p>
+          <p class="mt-5 text-slate-600 text-lg leading-relaxed max-w-xl">
+            An IT educator and software developer passionate about building practical technology solutions,
+            empowering learners, and transforming ideas into meaningful digital applications.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" class="btn-primary">
+              View Projects
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn-ghost">Get in Touch</a>
+          </div>
+          <p class="mt-8 flex items-center gap-2 text-sm text-slate-500">
+            <svg class="w-4 h-4 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Calapan City, Oriental Mindoro, Philippines
+          </p>
+        </div>
+
+        <!-- Portrait placeholder: replace the monogram with <img src="assets/portrait.jpg" ...> -->
+        <div class="relative mx-auto w-64 sm:w-72 md:w-full max-w-sm">
+          <div class="absolute inset-0 translate-x-4 translate-y-4 rounded-3xl bg-navy-900"></div>
+          <div class="relative aspect-[4/5] rounded-3xl bg-gradient-to-br from-navy-700 to-navy-950 flex flex-col items-center justify-center text-white overflow-hidden">
+            <span class="font-display text-7xl font-extrabold tracking-tight">RA</span>
+            <span class="mt-3 text-sky-200 text-sm tracking-widest uppercase">Technology with Purpose</span>
+            <div class="absolute bottom-0 inset-x-0 h-1.5 bg-gradient-to-r from-sky-400 to-sky-200"></div>
+          </div>
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-lg border border-slate-100 px-4 py-3">
+            <p class="text-xs text-slate-500">Currently</p>
+            <p class="text-sm font-semibold text-navy-900">Lecturer II · City College of Calapan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THREE DIMENSIONS ============ -->
+    <section class="bg-navy-900 text-white">
+      <div class="container-x grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10">
+        <div class="py-10 md:px-8 first:md:pl-0">
+          <p class="text-sky-400 font-display font-bold text-lg">Academic</p>
+          <p class="mt-2 text-slate-300 text-sm leading-relaxed">An educator who teaches, mentors, and supports the development of future IT professionals.</p>
+        </div>
+        <div class="py-10 md:px-8">
+          <p class="text-sky-400 font-display font-bold text-lg">Technical</p>
+          <p class="mt-2 text-slate-300 text-sm leading-relaxed">A developer who designs and builds practical, database-driven information systems.</p>
+        </div>
+        <div class="py-10 md:px-8 last:md:pr-0">
+          <p class="text-sky-400 font-display font-bold text-lg">Innovation</p>
+          <p class="mt-2 text-slate-300 text-sm leading-relaxed">A professional focused on automation, research, entrepreneurship, and digital transformation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container-x grid lg:grid-cols-[1fr_1.3fr] gap-12">
+        <div class="reveal">
+          <p class="eyebrow">About Me</p>
+          <h2 class="h2">Connecting technology education with practical software development.</h2>
+        </div>
+        <div class="reveal space-y-5 text-slate-600 leading-relaxed">
+          <p>
+            I am <strong class="text-navy-900">Robin M. Almarez</strong>, a Lecturer II, IT educator, PHP/MySQL developer,
+            and TESDA Computer Systems Servicing NC II trainer based in Calapan City, Oriental Mindoro, Philippines.
+          </p>
+          <p>
+            My work focuses on connecting technology education with practical software development. I teach computing
+            and information systems subjects, guide students in programming and system-development activities, and
+            develop database-driven applications designed to support real-world processes.
+          </p>
+          <p>
+            My technical interests include PHP, MySQL, web application development, information systems, cybersecurity,
+            QR-based solutions, and workflow automation. I am committed to continuous learning, meaningful technology
+            innovation, and helping learners develop the knowledge and skills needed in a digital environment.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 pt-4">
+            <div class="rounded-xl bg-sky-50 p-4">
+              <p class="text-xs uppercase tracking-wide text-slate-500">Institution</p>
+              <p class="font-semibold text-navy-900">City College of Calapan</p>
+            </div>
+            <div class="rounded-xl bg-sky-50 p-4">
+              <p class="text-xs uppercase tracking-wide text-slate-500">Education</p>
+              <!-- TODO: add graduation year -->
+              <p class="font-semibold text-navy-900">BS Information Technology</p>
+              <p class="text-sm text-slate-600">Mindoro State University</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section bg-sky-50">
+      <div class="container-x">
+        <div class="reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 class="h2">Three roles, one purpose.</h2>
+          <p class="lead">Teaching, system-building, and technical training work together to solve problems and create opportunities.</p>
+        </div>
+
+        <div class="mt-12 grid lg:grid-cols-3 gap-6">
+          <article class="card reveal">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4 2 9l10 5 10-5-10-5zM6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+            </div>
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">IT Educator – Lecturer II</h3>
+            <p class="text-sm text-sky-500 font-medium">City College of Calapan</p>
+            <ul class="list-dot mt-4 space-y-2 text-sm text-slate-600">
+              <li>Teaching Information Technology and Information Systems subjects.</li>
+              <li>Preparing instructional materials, examinations, assessments, and rubrics.</li>
+              <li>Guiding students in programming, database, website, and capstone projects.</li>
+              <li>Evaluating student outputs, system demonstrations, and project presentations.</li>
+              <li>Connecting classroom concepts with practical technology applications.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
+            </div>
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">PHP/MySQL Software Developer</h3>
+            <p class="text-sm text-sky-500 font-medium">Web applications &amp; information systems</p>
+            <ul class="list-dot mt-4 space-y-2 text-sm text-slate-600">
+              <li>Developing database-driven web applications and administrative interfaces.</li>
+              <li>Designing relational databases and implementing CRUD and workflow features.</li>
+              <li>Building authentication, role-based access, reporting, and record management.</li>
+              <li>Exploring system integrations, APIs, QR-based processes, and automation.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path stroke-linecap="round" d="M8 20h8M12 16v4"/></svg>
+            </div>
+            <h3 class="mt-5 font-display font-bold text-xl text-navy-900">TESDA CSS NC II Trainer</h3>
+            <p class="text-sm text-sky-500 font-medium">Computer Systems Servicing</p>
+            <ul class="list-dot mt-4 space-y-2 text-sm text-slate-600">
+              <li>Preparing competency-based learning materials and session plans.</li>
+              <li>Facilitating hands-on hardware, software, and networking activities.</li>
+              <li>Supporting competency-based training and skills assessment preparation.</li>
+              <li>Teaching maintenance, troubleshooting, and repair concepts.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container-x">
+        <div class="reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 class="h2">Technical toolkit.</h2>
+          <p class="lead">Technologies used, studied, and explored across teaching and development work.</p>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="card reveal">
+            <h3 class="font-display font-bold text-navy-900">Backend &amp; Application</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">PHP</span><span class="chip">Native PHP</span><span class="chip">CodeIgniter 3</span>
+              <span class="chip">CodeIgniter 4</span><span class="chip">LavaLust</span><span class="chip">Composer</span>
+              <span class="chip !bg-slate-100 !text-slate-600">Node.js · exploring</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 class="font-display font-bold text-navy-900">Frontend</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
+              <span class="chip">jQuery</span><span class="chip">Ajax</span><span class="chip">Bootstrap</span>
+              <span class="chip">AdminLTE 4</span><span class="chip">Tailwind CSS</span><span class="chip">React</span>
+              <span class="chip !bg-slate-100 !text-slate-600">TypeScript · exploring</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 class="font-display font-bold text-navy-900">Databases</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">SQL</span>
+              <span class="chip">PDO</span><span class="chip">Relational Design</span><span class="chip">Normalization</span>
+              <span class="chip">CRUD</span><span class="chip">Migrations</span><span class="chip">Reporting</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 class="font-display font-bold text-navy-900">Development Tools</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">XAMPP</span><span class="chip">Laragon</span><span class="chip">Visual Studio</span>
+              <span class="chip">VS Code</span><span class="chip">Git</span><span class="chip">GitHub</span>
+              <span class="chip">npm</span><span class="chip">DataTables</span><span class="chip">PHPMailer</span>
+              <span class="chip">SweetAlert</span><span class="chip">Alertify</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 class="font-display font-bold text-navy-900">IT &amp; Systems</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Information Systems Dev</span><span class="chip">Cybersecurity Fundamentals</span>
+              <span class="chip">IT Security</span><span class="chip">Security Incident Handling</span><span class="chip">Hardware Troubleshooting</span>
+              <span class="chip">Computer Networking</span><span class="chip">QR Technology</span>
+              <span class="chip">Workflow Automation</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3 class="font-display font-bold text-navy-900">Academic &amp; Analytical</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Data Structures &amp; Algorithms</span><span class="chip">Information Management</span>
+              <span class="chip">Business Intelligence</span><span class="chip">Educational Technology</span>
+              <span class="chip">Data Analytics</span><span class="chip">Software Quality (ISO/IEC 25010)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section bg-sky-50">
+      <div class="container-x">
+        <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2 class="h2">Systems built for real processes.</h2>
+            <p class="lead">Information systems and development initiatives across education, organizations, and business.</p>
+          </div>
+          <div id="project-filters" class="flex flex-wrap gap-2">
+            <button data-filter="all" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-navy-900 text-white">All</button>
+            <button data-filter="php" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-white text-navy-900 border border-slate-200">PHP / MySQL</button>
+            <button data-filter="edtech" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-white text-navy-900 border border-slate-200">EdTech</button>
+            <button data-filter="integration" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-white text-navy-900 border border-slate-200">Integrations</button>
+          </div>
+        </div>
+
+        <!-- Status badges: update each project's status (Completed / In Development / Concept) before publishing. -->
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <article class="project card reveal flex flex-col" data-cat="php">
+            <div class="h-36 -mx-6 -mt-6 mb-5 rounded-t-2xl bg-gradient-to-br from-navy-800 to-navy-600 flex items-center justify-center">
+              <svg class="w-14 h-14 text-sky-200" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z"/><path stroke-linecap="round" d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg>
+            </div>
+            <span class="badge bg-amber-100 text-amber-800 self-start">Featured</span>
+            <h3 class="mt-3 font-display font-bold text-lg text-navy-900">QR-Based User Identification &amp; Verification System</h3>
+            <p class="mt-2 text-sm text-slate-600">A QR-enabled platform for validating registered individuals and displaying limited verification information.</p>
+            <ul class="list-dot mt-4 space-y-1.5 text-sm text-slate-600">
+              <li>QR code generation and scanning</li>
+              <li>Administrator, Registrar, and Verifier roles</li>
+              <li>Unique-token verification with OTP access</li>
+              <li>Multi-level approval workflow</li>
+            </ul>
+            <div class="mt-auto pt-5 flex flex-wrap gap-2">
+              <span class="chip">Native PHP</span><span class="chip">MySQL</span><span class="chip">PDO</span><span class="chip">QR</span>
+            </div>
+          </article>
+
+          <article class="project card reveal flex flex-col" data-cat="php">
+            <div class="h-36 -mx-6 -mt-6 mb-5 rounded-t-2xl bg-gradient-to-br from-sky-500 to-navy-700 flex items-center justify-center">
+              <svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path stroke-linecap="round" d="M3 10h18M8 3v4M16 3v4M8 15l2 2 4-4"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900">Attendance Management System</h3>
+            <p class="mt-2 text-sm text-slate-600">A web-based attendance registration and monitoring solution.</p>
+            <ul class="list-dot mt-4 space-y-1.5 text-sm text-slate-600">
+              <li>User registration and confirmation</li>
+              <li>Attendance record management</li>
+              <li>Administrative monitoring and reporting</li>
+            </ul>
+            <div class="mt-auto pt-5 flex flex-wrap gap-2">
+              <span class="chip">Web App</span><span class="chip">Database Management</span>
+            </div>
+          </article>
+
+          <article class="project card reveal flex flex-col" data-cat="edtech">
+            <div class="h-36 -mx-6 -mt-6 mb-5 rounded-t-2xl bg-gradient-to-br from-navy-900 to-sky-500 flex items-center justify-center">
+              <svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2V5zM4 19a2 2 0 0 1 2-2h12v4H6a2 2 0 0 1-2-2zM9 7h6M9 11h4"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900">CCC Moodle Learning Management System</h3>
+            <p class="mt-2 text-sm text-slate-600">A learning platform supporting course delivery and academic activities.</p>
+            <ul class="list-dot mt-4 space-y-1.5 text-sm text-slate-600">
+              <li>Course materials and enrollment management</li>
+              <li>Quizzes, examinations, and assignments</li>
+              <li>Mock Board Exam: question banks, time limits, randomization</li>
+              <li>Automatic evaluation of objective questions</li>
+            </ul>
+            <div class="mt-auto pt-5 flex flex-wrap gap-2">
+              <span class="chip">Moodle</span><span class="chip">EdTech</span>
+            </div>
+          </article>
+
+          <article class="project card reveal flex flex-col" data-cat="php">
+            <div class="h-36 -mx-6 -mt-6 mb-5 rounded-t-2xl bg-gradient-to-br from-navy-700 to-navy-950 flex items-center justify-center">
+              <svg class="w-14 h-14 text-sky-200" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V10l5 3V10l5 3V6l4 2v13"/></svg>
+            </div>
+            <span class="badge bg-slate-100 text-slate-600 self-start">Concept</span>
+            <h3 class="mt-3 font-display font-bold text-lg text-navy-900">Production &amp; Operations Management System</h3>
+            <p class="mt-2 text-sm text-slate-600">A management application supporting production and operational processes.</p>
+            <ul class="list-dot mt-4 space-y-1.5 text-sm text-slate-600">
+              <li>Production and operational records</li>
+              <li>Inventory-related workflows</li>
+              <li>Management reporting and monitoring</li>
+            </ul>
+            <div class="mt-auto pt-5 flex flex-wrap gap-2">
+              <span class="chip">LavaLust</span><span class="chip">PHP</span><span class="chip">MySQL</span>
+            </div>
+          </article>
+
+          <article class="project card reveal flex flex-col" data-cat="php">
+            <div class="h-36 -mx-6 -mt-6 mb-5 rounded-t-2xl bg-gradient-to-br from-sky-400 to-navy-800 flex items-center justify-center">
+              <svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.6 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>
+            </div>
+            <span class="badge bg-slate-100 text-slate-600 self-start">Concept</span>
+            <h3 class="mt-3 font-display font-bold text-lg text-navy-900">Pawnshop Management System</h3>
+            <p class="mt-2 text-sm text-slate-600">A system for recording and monitoring pawnshop transactions.</p>
+            <ul class="list-dot mt-4 space-y-1.5 text-sm text-slate-600">
+              <li>Customer and transaction records</li>
+              <li>Gold and motorcycle item categories</li>
+              <li>Maturity and expiration monitoring</li>
+              <li>Interest, grace-period, and penalty calculations</li>
+            </ul>
+            <div class="mt-auto pt-5 flex flex-wrap gap-2">
+              <span class="chip">PHP</span><span class="chip">MySQL</span>
+            </div>
+          </article>
+
+          <article class="project card reveal flex flex-col" data-cat="integration">
+            <div class="h-36 -mx-6 -mt-6 mb-5 rounded-t-2xl bg-gradient-to-br from-navy-600 to-sky-400 flex items-center justify-center">
+              <svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-navy-900">Other Systems &amp; Integrations</h3>
+            <p class="mt-2 text-sm text-slate-600">Additional applications explored in development and instructional work.</p>
+            <ul class="list-dot mt-4 space-y-1.5 text-sm text-slate-600">
+              <li>Event evaluation system with Google Sheets</li>
+              <li>Inventory management applications</li>
+              <li>Oriental Mindoro address management API</li>
+              <li>Student registration workflows</li>
+              <li>QR-based membership management</li>
+            </ul>
+            <div class="mt-auto pt-5 flex flex-wrap gap-2">
+              <span class="chip">PHP</span><span class="chip">APIs</span><span class="chip">Google Apps Script</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CREDENTIALS ============ -->
+    <section id="credentials" class="section">
+      <div class="container-x">
+        <div class="reveal">
+          <p class="eyebrow">Credentials</p>
+          <h2 class="h2">Education &amp; certifications.</h2>
+        </div>
+        <!-- Certificates with images: click a picture to view it full size -->
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="card reveal flex flex-col !p-0 overflow-hidden">
+            <button type="button" class="cert-open group relative block bg-slate-100" data-src="assets/certificates/cisco-ccst-networking.png" data-title="Cisco Certified Support Technician (CCST) Networking" aria-label="View the Cisco CCST Networking certificate full size">
+              <img src="assets/certificates/cisco-ccst-networking.png" alt="Cisco Certified Support Technician Networking certificate awarded to Robin Maranan Almarez, December 3, 2025" width="795" height="612" loading="lazy" class="w-full aspect-[4/3] object-cover object-top transition group-hover:scale-[1.02]" />
+              <span class="absolute inset-0 flex items-center justify-center bg-navy-900/0 group-hover:bg-navy-900/40 transition">
+                <span class="opacity-0 group-hover:opacity-100 transition px-3 py-1.5 rounded-lg bg-white text-navy-900 text-sm font-semibold">View certificate</span>
+              </span>
+            </button>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-xs font-semibold uppercase tracking-wide text-sky-500">Cisco · Certification</p>
+                <span class="badge bg-emerald-100 text-emerald-800">Active</span>
+              </div>
+              <h3 class="mt-2 font-display font-bold text-navy-900">Cisco Certified Support Technician (CCST) Networking</h3>
+              <dl class="mt-3 text-sm text-slate-600 space-y-1">
+                <div class="flex gap-2"><dt class="text-slate-500">Certified:</dt><dd>December 3, 2025</dd></div>
+                <div class="flex gap-2"><dt class="text-slate-500">Valid until:</dt><dd>December 2030</dd></div>
+                <div class="flex gap-2"><dt class="text-slate-500">Verification code:</dt><dd class="font-mono">CzLV-DkxX</dd></div>
+              </dl>
+              <a href="https://verify.certiport.com" target="_blank" rel="noopener" class="mt-auto pt-4 inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-sky-500">
+                Verify at Certiport
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-8 8M10 5H5v14h14v-5"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal flex flex-col !p-0 overflow-hidden">
+            <button type="button" class="cert-open group relative block bg-slate-100" data-src="assets/certificates/tesda-csih-level-1.png" data-title="Computer Security Incident Handling Level I" aria-label="View the Computer Security Incident Handling Level I certificate full size">
+              <img src="assets/certificates/tesda-csih-level-1.png" alt="TESDA Certificate of Training in Computer Security Incident Handling Level I awarded to Robin Maranan Almarez, July 31, 2024" width="793" height="578" loading="lazy" class="w-full aspect-[4/3] object-cover object-top transition group-hover:scale-[1.02]" />
+              <span class="absolute inset-0 flex items-center justify-center bg-navy-900/0 group-hover:bg-navy-900/40 transition">
+                <span class="opacity-0 group-hover:opacity-100 transition px-3 py-1.5 rounded-lg bg-white text-navy-900 text-sm font-semibold">View certificate</span>
+              </span>
+            </button>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="text-xs font-semibold uppercase tracking-wide text-sky-500">TESDA · Certificate of Training</p>
+              <h3 class="mt-2 font-display font-bold text-navy-900">Computer Security Incident Handling Level I</h3>
+              <dl class="mt-3 text-sm text-slate-600 space-y-1">
+                <div class="flex gap-2"><dt class="text-slate-500">Provider:</dt><dd>BCRV Tech-Voc, Inc., Calapan City</dd></div>
+                <div class="flex gap-2"><dt class="text-slate-500">Training:</dt><dd>June 26 – July 31, 2024 · 243 hours</dd></div>
+                <div class="flex gap-2"><dt class="text-slate-500">Program:</dt><dd>TESDA Scholar, Training for Work Scholarship Program (TWSP)</dd></div>
+              </dl>
+              <p class="mt-3 text-sm text-slate-600">Competencies include responding to security events and incidents, escalation and ticketing, and privacy and confidentiality of incident data.</p>
+            </div>
+          </article>
+
+          <article class="card reveal flex flex-col !p-0 overflow-hidden">
+            <button type="button" class="cert-open group relative block bg-slate-100" data-src="assets/certificates/microsoft-excel-pro.png" data-title="Get Certified as an Excel Pro! – Microsoft Essentials" aria-label="View the Microsoft Excel Pro certificate full size">
+              <img src="assets/certificates/microsoft-excel-pro.png" alt="Microsoft Skills for Jobs Certificate of Completion, Get Certified as an Excel Pro! – Microsoft Essentials, awarded to Robin Almarez" width="799" height="563" loading="lazy" class="w-full aspect-[4/3] object-cover object-top transition group-hover:scale-[1.02]" />
+              <span class="absolute inset-0 flex items-center justify-center bg-navy-900/0 group-hover:bg-navy-900/40 transition">
+                <span class="opacity-0 group-hover:opacity-100 transition px-3 py-1.5 rounded-lg bg-white text-navy-900 text-sm font-semibold">View certificate</span>
+              </span>
+            </button>
+            <div class="p-6 flex flex-col flex-1">
+              <p class="text-xs font-semibold uppercase tracking-wide text-sky-500">Microsoft · Certificate of Completion</p>
+              <h3 class="mt-2 font-display font-bold text-navy-900">Get Certified as an Excel Pro! – Microsoft Essentials</h3>
+              <dl class="mt-3 text-sm text-slate-600 space-y-1">
+                <div class="flex gap-2"><dt class="text-slate-500">Programme:</dt><dd>Microsoft Skills for Jobs</dd></div>
+                <div class="flex gap-2"><dt class="text-slate-500">Partners:</dt><dd>Jobstreet by SEEK, Mereka</dd></div>
+                <!-- The certificate says 10/6/2026: replace "2026" with the full date (October 6 or June 10) -->
+                <div class="flex gap-2"><dt class="text-slate-500">Completed:</dt><dd>2026</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <!-- Other credentials. TODO: add dates and proof for each -->
+        <h3 class="mt-14 reveal font-display font-bold text-lg text-navy-900">Education &amp; TESDA credentials</h3>
+        <div class="mt-5 grid sm:grid-cols-3 gap-6">
+          <div class="card reveal">
+            <p class="text-xs font-semibold uppercase tracking-wide text-sky-500">Education</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Bachelor of Science in Information Technology</h3>
+            <p class="mt-2 text-sm text-slate-500">Mindoro State University</p>
+          </div>
+          <div class="card reveal">
+            <p class="text-xs font-semibold uppercase tracking-wide text-sky-500">TESDA</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Training Methodology Level I</h3>
+            <p class="mt-2 text-sm text-slate-500">TM I — COC 1 passer</p>
+          </div>
+          <div class="card reveal">
+            <p class="text-xs font-semibold uppercase tracking-wide text-sky-500">TESDA</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Computer Systems Servicing NC II</h3>
+            <p class="mt-2 text-sm text-slate-500">Training specialization</p>
+          </div>
+        </div>
+
+        <!-- Full-size certificate viewer -->
+        <dialog id="cert-dialog" class="w-[min(92vw,960px)] max-h-[92vh] rounded-2xl p-0 shadow-2xl backdrop:bg-navy-950/80">
+          <div class="flex items-center justify-between gap-4 px-5 py-3 border-b border-slate-200">
+            <p id="cert-dialog-title" class="font-display font-bold text-navy-900"></p>
+            <button type="button" id="cert-dialog-close" class="p-2 rounded-lg text-slate-500 hover:bg-sky-100 hover:text-navy-900" aria-label="Close certificate">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+          <img id="cert-dialog-img" src="" alt="" class="w-full h-auto" />
+        </dialog>
+      </div>
+    </section>
+
+    <!-- ============ TEACHING ============ -->
+    <section id="teaching" class="section bg-navy-900 text-white">
+      <div class="container-x grid lg:grid-cols-2 gap-14">
+        <div class="reveal">
+          <p class="eyebrow !text-sky-400">Teaching</p>
+          <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Courses &amp; academic work.</h2>
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            Preparing learning materials, examinations, course documents, rubrics, programming activities, and capstone evaluation.
+          </p>
+          <ul class="mt-8 space-y-3 text-slate-200 text-sm">
+            <li class="flex gap-3"><span class="text-sky-400">→</span>Course syllabi and Tables of Specifications (TOS)</li>
+            <li class="flex gap-3"><span class="text-sky-400">→</span>Examination development, answer keys, and assessment instructions</li>
+            <li class="flex gap-3"><span class="text-sky-400">→</span>Algorithm, flowchart, and programming exercises</li>
+            <li class="flex gap-3"><span class="text-sky-400">→</span>Website development and system-defense activities</li>
+            <li class="flex gap-3"><span class="text-sky-400">→</span>Capstone project guidance and evaluation</li>
+            <li class="flex gap-3"><span class="text-sky-400">→</span>Performance, presentation, and timeliness rubrics</li>
+            <li class="flex gap-3"><span class="text-sky-400">→</span>LMS activities and mock board examination support</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="rounded-2xl overflow-hidden border border-white/10">
+            <table class="w-full text-sm">
+              <thead class="bg-white/5 text-left text-sky-200">
+                <tr><th class="px-5 py-3 font-semibold">Subject / Course</th><th class="px-5 py-3 font-semibold">Instructional Area</th></tr>
+              </thead>
+              <tbody class="divide-y divide-white/10 text-slate-200">
+                <tr><td class="px-5 py-3 font-medium text-white">CC104</td><td class="px-5 py-3">Information Technology</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">CC105 – Information Management</td><td class="px-5 py-3">Information management &amp; SQL</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">IT Security</td><td class="px-5 py-3">Cybersecurity concepts &amp; practices</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">IT Security Management</td><td class="px-5 py-3">Security management</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">Living in the IT Era</td><td class="px-5 py-3">Digital technology &amp; society</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">Data Structures &amp; Algorithms</td><td class="px-5 py-3">Programming, algorithms, flowcharts</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">Business Intelligence</td><td class="px-5 py-3">Business data &amp; analytics</td></tr>
+                <tr><td class="px-5 py-3 font-medium text-white">IS Electives</td><td class="px-5 py-3">Information Systems topics</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section id="research" class="section">
+      <div class="container-x">
+        <div class="reveal">
+          <p class="eyebrow">Research</p>
+          <h2 class="h2">Research interests.</h2>
+          <p class="lead">Research-informed technology solutions aligned with SDGs and CHED research priorities.</p>
+        </div>
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="card reveal">
+            <p class="font-display text-3xl font-extrabold text-sky-200">01</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">AI in Education</h3>
+            <p class="mt-2 text-sm text-slate-600">The impact of AI tools on Information Systems students, learning practices, and academic work.</p>
+          </div>
+          <div class="card reveal">
+            <p class="font-display text-3xl font-extrabold text-sky-200">02</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Digital Learning Technologies</h3>
+            <p class="mt-2 text-sm text-slate-600">Use of digital learning tools among middle-grade teachers in public elementary schools.</p>
+          </div>
+          <div class="card reveal">
+            <p class="font-display text-3xl font-extrabold text-sky-200">03</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Digital Literacy &amp; Employment Readiness</h3>
+            <p class="mt-2 text-sm text-slate-600">Digital competencies and employment preparedness among college students, including Hospitality students.</p>
+          </div>
+          <div class="card reveal">
+            <p class="font-display text-3xl font-extrabold text-sky-200">04</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Information Systems &amp; Institutional Development</h3>
+            <p class="mt-2 text-sm text-slate-600">Developing and evaluating systems that improve organizational processes and services.</p>
+          </div>
+          <div class="card reveal">
+            <p class="font-display text-3xl font-extrabold text-sky-200">05</p>
+            <h3 class="mt-2 font-display font-bold text-navy-900">Workplace Technology</h3>
+            <p class="mt-2 text-sm text-slate-600">Technology-related workplace experiences, faculty development, and institutional conditions.</p>
+          </div>
+          <div class="card reveal bg-sky-50 border-sky-100">
+            <h3 class="font-display font-bold text-navy-900">Related Interests</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip !bg-white">SDGs</span><span class="chip !bg-white">CHED Priorities</span>
+              <span class="chip !bg-white">ISO/IEC 25010</span><span class="chip !bg-white">Data Analytics</span>
+              <span class="chip !bg-white">Localized Info Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section bg-sky-50">
+      <div class="container-x">
+        <div class="reveal text-center max-w-2xl mx-auto">
+          <p class="eyebrow">Services</p>
+          <h2 class="h2">How I can help.</h2>
+          <p class="mt-4 text-slate-600">Practical technology services for schools, organizations, and small businesses.</p>
+        </div>
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <div class="card reveal text-center">
+            <div class="mx-auto w-12 h-12 rounded-full bg-sky-100 text-navy-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-navy-900">Website Development</h3>
+          </div>
+          <div class="card reveal text-center">
+            <div class="mx-auto w-12 h-12 rounded-full bg-sky-100 text-navy-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-navy-900">Database Applications</h3>
+          </div>
+          <div class="card reveal text-center">
+            <div class="mx-auto w-12 h-12 rounded-full bg-sky-100 text-navy-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6z"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-navy-900">System Maintenance</h3>
+          </div>
+          <div class="card reveal text-center">
+            <div class="mx-auto w-12 h-12 rounded-full bg-sky-100 text-navy-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5a1 1 0 0 1-1-1v-4zM20 14h-3v5h2a1 1 0 0 0 1-1v-4z"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-navy-900">IT Support</h3>
+          </div>
+          <div class="card reveal text-center sm:col-span-2 lg:col-span-1">
+            <div class="mx-auto w-12 h-12 rounded-full bg-sky-100 text-navy-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 3 4 14h7l-1 7 9-11h-7l1-7z"/></svg>
+            </div>
+            <h3 class="mt-4 font-semibold text-navy-900">Workflow Automation</h3>
+          </div>
+        </div>
+
+        <!-- Goals -->
+        <div class="mt-16 reveal">
+          <h3 class="font-display font-bold text-xl text-navy-900">Where I'm heading</h3>
+          <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-5 gap-4 text-sm">
+            <div class="rounded-xl bg-white p-4 border border-slate-200"><p class="font-semibold text-navy-900">Automation Specialist</p><p class="mt-1 text-slate-600">Integrations that cut repetitive work.</p></div>
+            <div class="rounded-xl bg-white p-4 border border-slate-200"><p class="font-semibold text-navy-900">IT Virtual Assistant</p><p class="mt-1 text-slate-600">Remote IT support, web, and data tasks.</p></div>
+            <div class="rounded-xl bg-white p-4 border border-slate-200"><p class="font-semibold text-navy-900">Full-Stack Developer</p><p class="mt-1 text-slate-600">Frontend, backend, APIs, architecture.</p></div>
+            <div class="rounded-xl bg-white p-4 border border-slate-200"><p class="font-semibold text-navy-900">Academic &amp; Research</p><p class="mt-1 text-slate-600">Better teaching and research practice.</p></div>
+            <div class="rounded-xl bg-white p-4 border border-slate-200"><p class="font-semibold text-navy-900">SaaS &amp; Digital Products</p><p class="mt-1 text-slate-600">Useful software and subscription apps.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container-x">
+        <div class="rounded-3xl bg-gradient-to-br from-navy-900 to-navy-700 text-white p-8 md:p-14 grid lg:grid-cols-2 gap-12 reveal">
+          <div>
+            <p class="eyebrow !text-sky-400">Contact</p>
+            <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Let's build something useful together.</h2>
+            <p class="mt-4 text-slate-300 leading-relaxed">
+              Open to collaborations, system development projects, training engagements, and research partnerships.
+            </p>
+            <!-- TODO: replace the placeholder email and profile URLs below -->
+            <ul class="mt-8 space-y-4">
+              <li>
+                <a href="mailto:your.email@example.com" class="flex items-center gap-3 hover:text-sky-200 transition">
+                  <span class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  </span>
+                  your.email@example.com
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener" class="flex items-center gap-3 hover:text-sky-200 transition">
+                  <span class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+                  </span>
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" class="flex items-center gap-3 hover:text-sky-200 transition">
+                  <span class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+                  </span>
+                  LinkedIn
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form id="contact-form" action="contact.php" method="post" novalidate class="bg-white rounded-2xl p-6 md:p-8 text-slate-800 space-y-4">
+            <!-- Spam traps: hidden from people, filled in by bots -->
+            <div class="absolute -left-[9999px] w-px h-px overflow-hidden" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <input type="hidden" name="started_at" id="started_at" />
+            <div>
+              <label for="name" class="block text-sm font-medium text-navy-900">Name</label>
+              <input id="name" name="name" required maxlength="100" autocomplete="name" class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-400" />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-navy-900">Email</label>
+              <input id="email" name="email" type="email" required maxlength="254" autocomplete="email" class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-400" />
+            </div>
+            <div>
+              <label for="subject" class="block text-sm font-medium text-navy-900">Subject</label>
+              <select id="subject" name="subject" class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-400">
+                <option>System / Website Development</option>
+                <option>IT Support or Training</option>
+                <option>Research Collaboration</option>
+                <option>Other Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-navy-900">Message</label>
+              <textarea id="message" name="message" rows="4" required minlength="10" maxlength="5000" class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-400"></textarea>
+            </div>
+            <button id="contact-submit" type="submit" class="btn-primary w-full justify-center disabled:opacity-60 disabled:cursor-not-allowed">
+              <svg id="contact-spinner" class="hidden w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="3" class="opacity-25"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+              <span id="contact-submit-label">Send Message</span>
+            </button>
+            <p id="contact-status" role="status" aria-live="polite" class="hidden text-sm rounded-lg px-4 py-3"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 py-8">
+    <div class="container-x flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
+      <p>© <span id="year"></span> Robin M. Almarez. All rights reserved.</p>
+      <p class="font-medium text-navy-900">Teaching. Developing. Innovating. — Technology with Purpose.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
