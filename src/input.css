@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .section { @apply py-20 md:py-28; }
+  .container-x { @apply max-w-6xl mx-auto px-5 sm:px-8; }
+  .eyebrow { @apply text-sm font-semibold uppercase tracking-[0.18em] text-sky-500; }
+  .h2 { @apply font-display text-3xl md:text-4xl font-bold text-navy-900 mt-2; }
+  .lead { @apply mt-4 text-slate-600 max-w-2xl leading-relaxed; }
+  .card { @apply bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm transition hover:shadow-md hover:-translate-y-0.5; }
+  .chip { @apply inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-sky-100 text-navy-700; }
+  .badge { @apply inline-block text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded; }
+  .nav-link { @apply text-sm font-medium text-slate-600 hover:text-navy-900 transition; }
+  .nav-link.active { @apply text-navy-900; }
+  .btn-primary { @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-900 text-white font-semibold hover:bg-navy-700 transition; }
+  .btn-ghost { @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-navy-900/20 text-navy-900 font-semibold hover:bg-sky-100 transition; }
+  .list-dot li { @apply relative pl-5; }
+  .list-dot li::before { content: ''; @apply absolute left-0 top-2.5 w-1.5 h-1.5 rounded-full bg-sky-500; }
+  .reveal { @apply opacity-0 translate-y-6 transition duration-700 ease-out; }
+  .reveal.in { @apply opacity-100 translate-y-0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { @apply opacity-100 translate-y-0 transition-none; }
+}
