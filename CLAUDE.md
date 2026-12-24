@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Personal portfolio for Robin M. Almarez (Lecturer II, IT educator, PHP/MySQL developer, TESDA CSS NC II trainer). A single static page with a PHP contact form. Live at https://portfolio.capstoneokuls.net/ (PHP host). Repo: https://github.com/AlmarezRobin/my-portfolio (public).
+Personal portfolio for Robin M. Almarez (Lecturer II, IT educator, PHP/MySQL developer). A single static page with a PHP contact form. Live at https://portfolio.capstoneokuls.net/ (PHP host). Repo: https://github.com/AlmarezRobin/my-portfolio (public).
 
 ## Stack
 
@@ -27,12 +27,12 @@ php -S 127.0.0.1:8000   # local server; the contact form needs PHP, not file://
 
 ## Content accuracy
 
-The content comes from Robin's professional profile. Don't invent achievements, dates, metrics, employers or project results. Several projects are concepts or still in progress; keep their status badges honest. Unknown details stay as `<!-- TODO -->` comments rather than guesses.
+The content comes from Robin's professional profile. Don't invent achievements, dates, metrics, employers or project results. Robin is not a TESDA/CSS NC II trainer: Robin passed TM I COC 1 only, so never describe Robin as a trainer. Several projects are concepts or still in progress; keep their status badges honest. Unknown details stay as `<!-- TODO -->` comments rather than guesses.
 
 Still to fill in:
 - Graduation year (BS Information Technology, Mindoro State University).
 - The exact completion date of the Microsoft Excel certificate. It reads "10/6/2026", which could be October 6 or June 10.
-- Dates and proof for TESDA TM I and CSS NC II.
+- Date and proof for TESDA TM I (COC 1 passed).
 - The real email, GitHub and LinkedIn links (placeholders in `#contact`).
 - Project screenshots and links.
 

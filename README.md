@@ -1,6 +1,6 @@
 # Robin M. Almarez — Portfolio
 
-Personal portfolio website: Lecturer II, IT Educator, PHP/MySQL Developer, and TESDA CSS NC II Trainer.
+Personal portfolio website: Lecturer II, IT Educator, and PHP/MySQL Developer.
 
 Built with HTML, Tailwind CSS (compiled), vanilla JavaScript, and a PHP contact form using PHPMailer.
 
