@@ -107,10 +107,31 @@ const setSending = sending => {
   submitLabel.textContent = sending ? 'Sending…' : 'Send Message';
 };
 
+// Static hosting (GitHub Pages, or the file opened directly) can't run contact.php:
+// there the form opens the visitor's email app instead, addressed to the email link in #contact.
+const isStaticHost = location.hostname.endsWith('github.io') || location.protocol === 'file:';
+const contactEmail = (document.querySelector('#contact a[href^="mailto:"]')?.getAttribute('href') || '')
+  .replace(/^mailto:/, '');
+
+const openEmailApp = () => {
+  const fd = new FormData(form);
+  const subject = `[Portfolio] ${fd.get('subject')} — ${fd.get('name')}`;
+  const body = `${fd.get('message')}\n\n— ${fd.get('name')} (${fd.get('email')})`;
+  window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  showStatus('success', 'Your email app should open with the message ready to send. If it doesn\'t, email me at ' + contactEmail + '.');
+};
+
 form.addEventListener('submit', async e => {
   e.preventDefault();
   if (!form.checkValidity()) {
     form.reportValidity();
+    return;
+  }
+  // Bots fill the hidden field; quietly ignore them.
+  if (form.elements.website.value) return;
+
+  if (isStaticHost) {
+    openEmailApp();
     return;
   }
 
@@ -135,9 +156,11 @@ form.addEventListener('submit', async e => {
       document.getElementById('started_at').value = Date.now();
     }
   } catch (err) {
-    showStatus('error', err.message === 'no-php'
-      ? 'The contact form needs a PHP server. Please email me directly.'
-      : 'Could not reach the server. Please check your connection and try again, or email me directly.');
+    if (err.message === 'no-php') {
+      openEmailApp();
+    } else {
+      showStatus('error', 'Could not reach the server. Please check your connection and try again, or email me directly.');
+    }
   } finally {
     setSending(false);
   }

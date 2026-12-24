@@ -42,4 +42,5 @@ The repo is public. In `assets/certificates/tesda-csih-level-1.png` the ULI numb
 
 ## Deployment
 
-The site needs a host with PHP 8.1+ for the contact form; GitHub Pages serves the page but can't send mail. Upload: `index.html`, `contact.php`, `config.php`, `.htaccess`, `css/`, `js/`, `assets/` and `vendor/` (from `composer install --no-dev`).
+- **GitHub Pages** (live at https://almarezrobin.github.io/my-portfolio/): every push to `main` runs `.github/workflows/pages.yml`, which builds the CSS and publishes only `index.html`, `css/`, `js/` and `assets/`. When adding a new top-level folder the page needs, add it to the workflow's copy step. Pages can't run PHP, so on `github.io` (and `file://`) `js/main.js` skips `contact.php` and opens the visitor's email app, addressed to the `mailto:` link in `#contact`.
+- **PHP host** (for the real contact form, PHP 8.1+): upload `index.html`, `contact.php`, `config.php`, `.htaccess`, `css/`, `js/`, `assets/` and `vendor/` (from `composer install --no-dev`).

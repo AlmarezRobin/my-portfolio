@@ -37,6 +37,11 @@ Run the site with XAMPP/Apache or `php -S localhost:8000` so the contact form wo
 
 ## Deploying
 
-Run `npm run build` and `composer install --no-dev`, then upload:
+**GitHub Pages:** every push to `main` builds and publishes the site through
+`.github/workflows/pages.yml` (Settings → Pages → Source: GitHub Actions).
+Pages can't run PHP, so there the contact form opens the visitor's email app instead.
+
+**PHP host** (for the contact form to send mail directly): run `npm run build` and
+`composer install --no-dev`, then upload:
 `index.html`, `contact.php`, `config.php`, `.htaccess`, `css/`, `js/`, `assets/`, and `vendor/`.
 The host needs PHP 8.1 or newer.
