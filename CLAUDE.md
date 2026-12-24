@@ -38,7 +38,7 @@ Still to fill in:
 
 ## Privacy
 
-The repo is public. In `assets/certificates/tesda-csih-level-1.png` the ULI number and the QR code are blurred on purpose: keep them hidden if the image is ever replaced. Personal ID numbers (ULI, government IDs, student numbers) must be blurred or cropped out before any image goes into the repo. Ask before adding images or documents that carry them.
+The repo is public. On the TESDA certificates (`assets/certificates/tesda-*.png`) the ULI number and the QR code are blurred on purpose: keep them hidden if an image is ever replaced. Personal ID numbers (ULI, government IDs, student numbers) must be blurred or cropped out before any image goes into the repo. Ask before adding images or documents that carry them.
 
 ## Deployment
 
