@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Personal portfolio for Robin M. Almarez (Lecturer II, IT educator, PHP/MySQL developer, TESDA CSS NC II trainer). A single static page with a PHP contact form. Repo: https://github.com/AlmarezRobin/my-portfolio (public).
+Personal portfolio for Robin M. Almarez (Lecturer II, IT educator, PHP/MySQL developer, TESDA CSS NC II trainer). A single static page with a PHP contact form. Live at https://portfolio.capstoneokuls.net/ (PHP host). Repo: https://github.com/AlmarezRobin/my-portfolio (public).
 
 ## Stack
 
@@ -42,5 +42,6 @@ The repo is public. On the TESDA certificates (`assets/certificates/tesda-*.png`
 
 ## Deployment
 
-- **GitHub Pages** (live at https://almarezrobin.github.io/my-portfolio/): every push to `main` runs `.github/workflows/pages.yml`, which builds the CSS and publishes only `index.html`, `css/`, `js/` and `assets/`. When adding a new top-level folder the page needs, add it to the workflow's copy step. Pages can't run PHP, so on `github.io` (and `file://`) `js/main.js` skips `contact.php` and opens the visitor's email app, addressed to the `mailto:` link in `#contact`.
-- **PHP host** (for the real contact form, PHP 8.1+): upload `index.html`, `contact.php`, `config.php`, `.htaccess`, `css/`, `js/`, `assets/` and `vendor/` (from `composer install --no-dev`).
+- Live on a PHP host at https://portfolio.capstoneokuls.net/. `config.php` exists only on the server (Gmail SMTP with an App Password); never recreate, overwrite or commit it.
+- The host needs `index.html`, `contact.php`, `config.php`, `.htaccess`, `css/`, `js/`, `assets/` and `vendor/` (from `composer install --no-dev`). `.htaccess` blocks the rest; when adding new non-public files, block them there too.
+- GitHub Pages is not used (the workflow was removed). On `github.io` and `file://`, `js/main.js` still skips `contact.php` and opens the visitor's email app, addressed to the `mailto:` link in `#contact`.

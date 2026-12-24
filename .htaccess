@@ -1,8 +1,8 @@
-# Block web access to secrets, dependencies and build files (Apache / XAMPP / most shared hosts).
-<FilesMatch "^(config(\.example)?\.php|composer\.(json|lock)|package(-lock)?\.json|tailwind\.config\.js|\.gitignore)$">
+# Block web access to secrets, dependencies, docs and build files (Apache / XAMPP / most shared hosts).
+<FilesMatch "^(config(\.example)?\.php|composer\.(json|lock)|package(-lock)?\.json|tailwind\.config\.js|\.gitignore|.*\.md)$">
     Require all denied
 </FilesMatch>
 
-RedirectMatch 404 ^/(.*/)?(vendor|node_modules|src)(/|$)
+RedirectMatch 404 ^/(.*/)?(vendor|node_modules|src|\.git|\.github)(/|$)
 
 Options -Indexes
